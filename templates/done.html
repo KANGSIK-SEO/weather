@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>마음날씨 - 기록 완료</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+    background: linear-gradient(160deg, #e0f0ff 0%, #c8e6fa 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .card {
+    background: white;
+    border-radius: 24px;
+    padding: 48px 36px;
+    max-width: 380px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+  }
+  .icon { font-size: 5rem; display: block; margin-bottom: 16px; }
+  h1 { font-size: 1.5rem; color: #1a5276; margin-bottom: 8px; }
+  p { color: #5d6d7e; font-size: 1rem; line-height: 1.7; margin-bottom: 32px; }
+  a {
+    display: inline-block;
+    padding: 14px 32px;
+    background: #3498db;
+    color: white;
+    border-radius: 14px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1rem;
+  }
+  a:hover { background: #2980b9; }
+</style>
+</head>
+<body>
+<div class="card">
+  <span class="icon">{{ mood[0] }}</span>
+  <h1>기록 완료!</h1>
+  <p>
+    {% if user %}{{ user.name }} 어르신,{% endif %}<br>
+    오늘 마음날씨 <strong>「{{ mood[1] }}」</strong>으로<br>
+    기록되었습니다. 감사합니다 😊
+  </p>
+  <a href="/">처음으로</a>
+</div>
+</body>
+</html>
